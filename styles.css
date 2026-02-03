@@ -1,0 +1,30 @@
+header img{
+    height: 300px;
+}
+nav a{
+    font-family: Audiowide;
+    background-color: rgb(1, 59, 107);
+    border-radius: 20px 0px 20px 0px;
+    text-decoration: none;
+    color: #0eb2db;
+    font-size: 20px;
+    padding: 5px 15px;
+    border-radius: 20px 0px 20px 0px;
+    transition: 1s;
+}
+header{
+    text-align: center;
+    background-color: rgb(197, 210, 226);
+    color: hsl(224, 32%, 39%);
+}
+nav a:hover{
+    color: #0e3f7e;
+    background-color: lightsteelblue;
+    border-radius: 20px 0px 20px 0px;
+    box-shadow: 5pc 5px 5px -2px rgb(6, 87, 180);
+    padding: 7px 20px;
+    transition: 0.5s;
+}
+body{
+    margin: 0;
+}
